@@ -1,0 +1,28 @@
+{
+  "industry_benchmarks": {
+    "artificial_intelligence": {
+      "avg_cagr": 0.37,
+      "ebitda_margin": "25-35%",
+      "risk_level": "High"
+    },
+    "renewable_energy": {
+      "avg_cagr": 0.12,
+      "ebitda_margin": "15-20%",
+      "risk_level": "Low"
+    },
+    "saas_software": { 
+      "avg_cagr": 0.18,
+      "ebitda_margin": "20-30%",
+      "risk_level": "Medium"
+    },
+    "semiconductors": {
+      "avg_cagr": 0.08,
+      "ebitda_margin": "40%",
+      "risk_level": "Medium"
+    }
+  },
+  "update_metadata": {
+    "last_reviewed": "2024-Q3",
+    "analyst_id": "AN-9902"
+  }
+}
